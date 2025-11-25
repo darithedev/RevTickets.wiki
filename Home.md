@@ -121,7 +121,7 @@ When running, visit http://localhost:8000/docs for interactive API documentation
 
 This project is part of the Revature training program.
 
-#=============================================================================================================
+#============================================================================================
 # Ticketing System Enhancements and Bugs
 
 **Source:** https://github.com/Revature/RevTickets/wiki/Enhancements-&-Bugs  
